@@ -38,18 +38,32 @@ void arithmetic_sum() {
     (void)total;
 }
 
+void mod_cycle() {
+    int acc = 0;
+    for (int i = 0; i < 20; ++i) acc = (acc + i * 3) % 7;
+    (void)acc;
+}
+
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
 extern "C" int lunar_canyon();
-extern "C" void ivory_vale();
-extern "C" void noble_fjord();
-extern "C" void prime_meadow();
+extern "C" void radiant_haven();
+extern "C" void mellow_prism();
+extern "C" void brisk_orbit();
 
 int main() {
     digit_product();
     max_of_two();
     text_contains();
     arithmetic_sum();
-    ivory_vale();
-    noble_fjord();
-    prime_meadow();
+    mod_cycle();
+    count_down();
+    radiant_haven();
+    mellow_prism();
+    brisk_orbit();
     return lunar_canyon();
 }
